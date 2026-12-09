@@ -1,20 +1,33 @@
-# STAY ROUTE
+# 🏨 STAY ROUTE — Hotel Discovery Landing Page
 
-A responsive, premium hotel discovery landing page built with HTML5 and CSS3 only.
+A modern, responsive hotel discovery and travel stay landing page built using **HTML5** and **CSS3**, created as **Level 1 - Task 1** for the **Oasis Infobyte Web Development and Designing Internship (OIBSIP)**.
 
-## Run locally
+---
 
-Open `index.html` directly in a browser, or serve the project directory with any local static server:
+## ✨ Features
 
-```bash
-python -m http.server 8000
-```
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile viewports.
+- **Semantic HTML5:** Structured with clean, accessible, and SEO-friendly markup.
+- **Custom CSS3 Styling:** Modern layout, typography, cards, and hover transitions without external frameworks.
+- **Curated Visuals:** High-quality local hotel and destination imagery for fast loading.
 
-Then visit `http://localhost:8000/stay-route/`.
+---
 
-## Project structure
+## 🛠️ Tech Stack
 
-- `index.html` — semantic page structure
-- `css/style.css` — complete responsive styling
-- `assets/images/` — local hotel and destination photography
-- `assets/icons/` — reserved for local icon assets
+- **HTML5** — Page structure and semantic layout
+- **CSS3** — Flexbox/Grid layouts, responsive media queries, and styling
+
+---
+
+## 📂 Project Structure
+
+```text
+stay-route/
+├── assets/
+│   ├── icons/          # Local icon assets
+│   └── images/         # Hotel and destination photography
+├── css/
+│   └── style.css       # Main stylesheet and responsive rules
+├── index.html          # Main landing page markup
+└── README.md           # Project documentation
